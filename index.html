@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>贪吃蛇游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 游戏主容器 -->
+    <div class="game-container">
+        <!-- 设置按钮 -->
+        <div class="settings-container">
+            <button id="settingsBtn" class="settings-btn">⚙️ 设置</button>
+            <div id="settingsPanel" class="settings-panel">
+                <h3>游戏设置</h3>
+                
+                <!-- 速度设置 -->
+                <div class="setting-item">
+                    <label>游戏速度:</label>
+                    <select id="speedSelect">
+                        <option value="200">慢速</option>
+                        <option value="150" selected>中速</option>
+                        <option value="100">快速</option>
+                        <option value="70">极速</option>
+                    </select>
+                </div>
+                
+                <!-- 网格大小设置 -->
+                <div class="setting-item">
+                    <label>网格大小:</label>
+                    <select id="gridSelect">
+                        <option value="15" selected>15x15</option>
+                        <option value="20">20x20</option>
+                        <option value="25">25x25</option>
+                    </select>
+                </div>
+                
+                <!-- 主题设置 -->
+                <div class="setting-item">
+                    <label>游戏主题:</label>
+                    <select id="themeSelect">
+                        <option value="dark" selected>深色主题</option>
+                        <option value="light">浅色主题</option>
+                        <option value="neon">霓虹主题</option>
+                    </select>
+                </div>
+                
+                <!-- 蛇颜色设置 -->
+                <div class="setting-item">
+                    <label>蛇颜色:</label>
+                    <input type="color" id="snakeColor" value="#4CAF50">
+                </div>
+                
+                <!-- 食物颜色设置 -->
+                <div class="setting-item">
+                    <label>食物颜色:</label>
+                    <input type="color" id="foodColor" value="#f44336">
+                </div>
+                
+                <!-- 应用按钮 -->
+                <button id="applySettingsBtn" class="apply-btn">应用设置</button>
+            </div>
+        </div>
+        
+        <!-- 游戏标题 -->
+        <h1>贪吃蛇游戏</h1>
+        
+        <!-- 计分板：显示当前得分和最高得分 -->
+        <div class="score-board">
+            <span>得分: <span id="score">0</span></span>
+            <span>最高得分: <span id="high-score">0</span></span>
+        </div>
+        
+        <!-- 游戏画布：用于渲染游戏画面 -->
+        <canvas id="gameCanvas"></canvas>
+        
+        <!-- 控制按钮区域 -->
+        <div class="controls">
+            <button id="startBtn">开始游戏</button>
+            <button id="pauseBtn">暂停游戏</button>
+            <button id="restartBtn">重新开始</button>
+        </div>
+        
+        <!-- 游戏操作说明 -->
+        <div class="instructions">
+            <p>使用方向键或 WASD 控制蛇的移动方向</p>
+            <p>吃到食物得分，撞到墙壁或自己则游戏结束</p>
+        </div>
+    </div>
+    
+    <!-- 引入游戏逻辑脚本 -->
+    <script src="script.js"></script>
+</body>
+</html>

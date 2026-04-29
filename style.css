@@ -1,0 +1,215 @@
+/* 全局样式重置 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 页面主体样式 */
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 游戏容器 */
+.game-container {
+    text-align: center;
+    padding: 20px;
+    position: relative;
+}
+
+/* 设置按钮容器 */
+.settings-container {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+/* 设置按钮 */
+.settings-btn {
+    background: #0f3460;
+    color: #fff;
+    padding: 8px 16px;
+    font-size: 0.9rem;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.settings-btn:hover {
+    background: #1a4d8a;
+    transform: scale(1.05);
+}
+
+/* 设置面板 */
+.settings-panel {
+    position: absolute;
+    top: 50px;
+    right: 0;
+    background: #1a1a2e;
+    border: 2px solid #0f3460;
+    border-radius: 10px;
+    padding: 20px;
+    min-width: 250px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+    display: none;
+    z-index: 100;
+}
+
+.settings-panel.show {
+    display: block;
+}
+
+.settings-panel h3 {
+    color: #fff;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #0f3460;
+}
+
+/* 设置项 */
+.setting-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.setting-item label {
+    color: #ccc;
+    font-size: 0.9rem;
+}
+
+.setting-item select {
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: 1px solid #0f3460;
+    background: #16213e;
+    color: #fff;
+    cursor: pointer;
+}
+
+.setting-item input[type="color"] {
+    width: 40px;
+    height: 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* 应用按钮 */
+.apply-btn {
+    width: 100%;
+    background: #4CAF50;
+    color: white;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.apply-btn:hover {
+    background: #45a049;
+    transform: scale(1.02);
+}
+
+/* 游戏标题 */
+h1 {
+    color: #fff;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* 计分板样式 */
+.score-board {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 20px;
+}
+
+.score-board span {
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* 游戏画布样式 */
+#gameCanvas {
+    border: 4px solid #0f3460;
+    border-radius: 8px;
+    background: #1a1a2e;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+/* 控制按钮区域 */
+.controls {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+/* 按钮基础样式 */
+button {
+    padding: 10px 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* 开始按钮样式 */
+#startBtn {
+    background: #4CAF50;
+    color: white;
+}
+
+#startBtn:hover {
+    background: #45a049;
+    transform: scale(1.05);
+}
+
+/* 暂停按钮样式 */
+#pauseBtn {
+    background: #ff9800;
+    color: white;
+}
+
+#pauseBtn:hover {
+    background: #f57c00;
+    transform: scale(1.05);
+}
+
+/* 重新开始按钮样式 */
+#restartBtn {
+    background: #f44336;
+    color: white;
+}
+
+#restartBtn:hover {
+    background: #da190b;
+    transform: scale(1.05);
+}
+
+/* 操作说明样式 */
+.instructions {
+    margin-top: 20px;
+    color: #aaa;
+    font-size: 0.9rem;
+}
+
+.instructions p {
+    margin-bottom: 5px;
+}
